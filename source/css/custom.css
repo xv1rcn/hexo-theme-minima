@@ -1,33 +1,7 @@
-/* dm-serif-display-regular - latin */
-@font-face {
-  font-family: 'DM Serif Display';
-  font-style: normal;
-  font-weight: 400;
-  src: url('../fonts/dm-serif-display-v4-latin-regular.eot'); /* IE9 Compat Modes */
-  src: local('DM Serif Display Regular'), local('DMSerifDisplay-Regular'),
-       url('../fonts/dm-serif-display-v4-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
-       url('../fonts/dm-serif-display-v4-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
-       url('../fonts/dm-serif-display-v4-latin-regular.woff') format('woff'), /* Modern Browsers */
-       url('../fonts/dm-serif-display-v4-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
-       url('../fonts/dm-serif-display-v4-latin-regular.svg#DMSerifDisplay') format('svg'); /* Legacy iOS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter&family=Noto+Sans+SC&display=swap');
 
-  font-display: swap; /* Add font-display */
-}
-
-/* inter-regular - latin */
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  src: url('../fonts/inter-v2-latin-regular.eot'); /* IE9 Compat Modes */
-  src: local(''),
-       url('../fonts/inter-v2-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
-       url('../fonts/inter-v2-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
-       url('../fonts/inter-v2-latin-regular.woff') format('woff'), /* Modern Browsers */
-       url('../fonts/inter-v2-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
-       url('../fonts/inter-v2-latin-regular.svg#Inter') format('svg'); /* Legacy iOS */
-
-  font-display: swap; /* Add font-display */
+body {
+  font-family: "Inter", "HelveticaNeue", "Helvetica Neue", 'Noto Sans SC', Helvetica, Arial, sans-serif;
 }
 
 html {
@@ -43,27 +17,18 @@ img {
 }
 
 @media (min-width: 550px) {
-  /*
-  Side by side gallery
-  use with </> alignment
-  e.g.
-  [_gallery >](imgages/test.jpg)
-  */
   img[alt~="_gallery"] {
     max-width: 49.5%;
   }
 
-  /* Aligned to the right */
   img[alt$=">"] {
     float: right;
   }
 
-  /* Aligned to the left */
   img[alt$="<"] {
     float: left;
   }
 
-  /* Centered image */
   img[alt$="><"] {
     display: block;
     margin: auto;
@@ -138,19 +103,6 @@ img {
   margin: auto;
 }
 
-.mode {
-  position: absolute;
-  display: block;
-  cursor: pointer;
-  -webkit-touch-callout: none; /* iOS Safari */
-    -webkit-user-select: none; /* Safari */
-     -khtml-user-select: none; /* Konqueror HTML */
-       -moz-user-select: none; /* Old versions of Firefox */
-        -ms-user-select: none; /* Internet Explorer/Edge */
-            user-select: none; /* Non-prefixed version, currently
-                                  supported by Chrome, Edge, Opera and Firefox */
-}
-
 .text-center {
   text-align: center;
 }
@@ -176,11 +128,6 @@ code:not(pre code) {
   font-size: 85%;
 }
 
-body.darkmode code:not(pre code) {
-  background-color: rgb(65, 65, 65);
-}
-
-/* blockquote */
 blockquote {
   font-family: 'Inter';
   background-color: rgba(148, 148, 149, 0.08) ;
@@ -201,7 +148,6 @@ blockquote footer cite:before {
   padding: 0 0.5em;
 }
 
-/* Scroll bar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -218,12 +164,6 @@ blockquote footer cite:before {
   background-color: rgb(128 128 128 / 100%);
 }
 
-/* Footer */
-a.footer-link:hover,
-a.footer-link:focus {
-  cursor: pointer;
-}
-
 .svg-hov {
   transition: all .2s ease-in-out;
 }
@@ -231,31 +171,6 @@ a.footer-link:focus {
   transform: translateY(-3px);
   transition: all .2s ease-in-out;
 
-}
-
-.hexo {
-  fill: #03adfc;
-  vertical-align: middle;
-  padding-bottom: 4px;
-}
-
-.github {
-  fill: #63636F;
-}
-.linkedin {
-  fill: #0073b1;
-}
-.twitter {
-  fill: #1DA1F2;
-}
-.instagram {
-  fill: #E4405F
-}
-.stackoverflow {
-  fill: #ca7516;
-}
-.nanobar {
-  left: 0;
 }
 
 body {
@@ -268,11 +183,6 @@ body {
   overflow-y: scroll;
   overflow-x: hidden;
   transition: all 0.3s ease-in-out;
-}
-
-body.darkmode {
-  background: rgb(34, 34, 38);
-  color: rgb(230, 230, 230);
 }
 
 .trans {
@@ -293,31 +203,4 @@ body.darkmode {
 
 .hidden {
   display: none;
-}
-
-#comments {
-  text-align: center;
-}
-
-#madewith {
-  text-align: center;
-}
-
-.posisi {
-  text-align: center;
-}
-
-@media (min-width: 550px) {
-  .posisi {
-    text-align: right;
-  }
-
-  #comments {
-    text-align: left;
-  }
-
-  #madewith {
-    text-align: left;
-  }
-
 }
